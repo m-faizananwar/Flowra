@@ -16,7 +16,7 @@ const nextConfig = {
         page('/site/:path*'),
       ],
       afterFiles: [],
-      fallback: [page('/:file(icon|apple-icon|opengraph-image|robots.txt|sitemap.xml)'), page('/fonts/:file')],
+      fallback: [page('/:file(icon|apple-icon|opengraph-image|robots.txt|sitemap.xml|llms.txt)'), page('/fonts/:file')],
     };
   },
   images: {
